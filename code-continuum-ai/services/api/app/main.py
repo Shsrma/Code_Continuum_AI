@@ -4,7 +4,7 @@ from fastapi.responses import JSONResponse
 from app.core.config import settings
 from app.core.logging import setup_logging, logger
 from app.core.exceptions import AppException
-from app.api.v1.router import api_v1_route
+from app.api.v1.router import api_v1_router
 from app.api.v1.health import get_health
 
 from app.db.base import Base

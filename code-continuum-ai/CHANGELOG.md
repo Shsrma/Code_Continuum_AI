@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Fixed
+- Corrected the `api_v1_router` import in `services/api/app/main.py`, which stopped the API from starting.
+
+### Added
+- Root `README.md`, MIT `LICENSE` and a repository-wide `.gitignore`.
+
+---
+
 ## [0.2.0] - 2026-09-01
 
 ### Added

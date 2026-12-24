@@ -41,7 +41,7 @@
   - Frontend builds cleanly with `npm run build` (0 TypeScript errors).
 
 ### In Progress
-- Transitioning to Phase 3: Project Management.
+- None. Phase 4: Repository Ingestion is next.
 
 ### Blocked Items
 - None.
